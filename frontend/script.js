@@ -1,5 +1,5 @@
 const API_BASE_URL =
-  window.TASK_MANAGER_API_BASE_URL || "http://localhost:8000";
+  window.TASK_MANAGER_API_BASE_URL || "https://task-manager-lc9i.onrender.com";
 
 const el = {
   errorBanner: document.getElementById("errorBanner"),
