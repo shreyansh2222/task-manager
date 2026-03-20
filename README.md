@@ -38,10 +38,11 @@ task-manager/
 
 ## Backend Setup (FastAPI)
 1. Prerequisite: Python 3.10+ recommended
-2. Install dependencies:
+2. Install dependencies (local):
    ```powershell
    py -m pip install fastapi "uvicorn[standard]" sqlalchemy aiosqlite
    ```
+   (For deployment, use `requirements.txt` at the project root.)
 3. Run the backend (from the project root):
    ```powershell
    py -m uvicorn backend.main:app --reload --port 8000
