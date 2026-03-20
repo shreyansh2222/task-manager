@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="topbarLeft">
+          <h1>Task Manager</h1>
+          <div id="tasksCount" class="subtle">0 tasks</div>
+        </div>
+        <div class="topbarRight">
+          <div class="pill">Task Board</div>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="card formCard">
+          <h2 class="cardTitle">Create Task</h2>
+          <div id="errorBanner" class="banner" role="alert" style="display: none;"></div>
+
+          <form id="taskForm" class="form" autocomplete="off">
+            <label for="titleInput">Title</label>
+            <input
+              id="titleInput"
+              name="title"
+              type="text"
+              placeholder="e.g., Buy groceries"
+              maxlength="255"
+              required
+            />
+
+            <label for="descriptionInput">Description (optional)</label>
+            <textarea
+              id="descriptionInput"
+              name="description"
+              placeholder="e.g., Milk, eggs, bread"
+              maxlength="1000"
+              rows="3"
+            ></textarea>
+
+            <button id="addTaskBtn" type="submit" class="btn btnPrimary">
+              Add Task
+            </button>
+          </form>
+        </section>
+
+        <section class="card listCard">
+          <h2 class="cardTitle">Tasks</h2>
+          <div id="initialLoading" class="loading" style="display: none;">
+            Loading tasks...
+          </div>
+          <ul id="tasksList" class="tasks" aria-live="polite"></ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
